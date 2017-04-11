@@ -1,6 +1,6 @@
 https://docs.unity3d.com/ScriptReference/BuildPipeline.BuildPlayer.html
 
-However no explicit switch to a platform is needed for the version before 5.4, it is needed by 5.5.
+No explicit switch to a platform is needed for the version before 5.4, however it is needed by 5.5.
 
 With 5.5, the following line is needed for switching a platform explicitly before using `BuildPipeline.BuildPlayer`.
 
