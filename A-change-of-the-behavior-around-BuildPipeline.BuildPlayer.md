@@ -8,6 +8,6 @@ With 5.5, the following line is needed for switching a platform explicitly befor
 EditorUserBuildSettings.SwitchActiveBuildTarget(BuildTarget.iOS); // for iOS
 ```
 
-This change causes critical issue for building a player with a homemade script to build a player.
+This change causes critical issues for building a player with a homemade script to build a player.
 
 Although many of error message would be shown with the failure to build a player, no helpful message is there.
