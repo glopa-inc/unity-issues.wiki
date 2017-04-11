@@ -2,7 +2,7 @@ https://docs.unity3d.com/ScriptReference/BuildPipeline.BuildPlayer.html
 
 However no explicit switch to a platform is needed for the version before 5.4, it is needed by 5.5.
 
-With 5.5, the following line is needed before using `BuildPipeline.BuildPlayer` for switching a platform explicitly.
+With 5.5, the following line is needed for switching a platform explicitly before using `BuildPipeline.BuildPlayer`.
 
 ```csharp
 EditorUserBuildSettings.SwitchActiveBuildTarget(BuildTarget.iOS); // for iOS
@@ -10,4 +10,4 @@ EditorUserBuildSettings.SwitchActiveBuildTarget(BuildTarget.iOS); // for iOS
 
 This change causes critical issue for building a player with a homemade building script.
 
-Although many of error message would be shown, no helpful message are there.
+Although many of error message would be shown with the failure to build a player, no helpful message is there.
